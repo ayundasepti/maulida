@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Personal Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="batik-layer">
+      <div class="truntum-pattern">
+        <svg xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <pattern id="truntum" width="75" height="75" patternUnits="userSpaceOnUse">
+              <g fill="none" stroke="#fff" stroke-width="1.8">
+                <path d="M37.5 8 C40 18 44 22 54 22 C44 26 40 30 37.5 40 C35 30 31 26 21 22 C31 22 35 18 37.5 8Z" />
+                <path d="M37.5 15 L44 22 L37.5 29 L31 22Z" />
+                <circle cx="37.5" cy="22" r="2.5" fill="#fff" />
+                <circle cx="8" cy="8" r="2" />
+                <circle cx="67" cy="8" r="2" />
+                <circle cx="8" cy="67" r="2" />
+                <circle cx="67" cy="67" r="2" />
+                <path d="M37.5 48 L42 53 L37.5 58 L33 53Z" />
+                <circle cx="37.5" cy="53" r="1.5" fill="#fff" />
+              </g>
+            </pattern>
+          </defs>
+          <rect width="100%" height="100%" fill="url(#truntum)" />
+        </svg>
+      </div>
+
+      <svg class="batik-decoration left" viewBox="0 0 200 200">
+        <g fill="none" stroke="#fff" stroke-width="3">
+          <path d="M100 10 C110 45 125 45 160 50 C125 60 115 75 100 110 C85 75 75 60 40 50 C75 45 90 45 100 10Z" />
+          <path d="M100 35 L125 60 L100 85 L75 60Z" />
+          <circle cx="100" cy="60" r="7" />
+        </g>
+      </svg>
+
+      <svg class="batik-decoration right" viewBox="0 0 200 200">
+        <g fill="none" stroke="#fff" stroke-width="3">
+          <path d="M100 10 C110 45 125 45 160 50 C125 60 115 75 100 110 C85 75 75 60 40 50 C75 45 90 45 100 10Z" />
+          <path d="M100 35 L125 60 L100 85 L75 60Z" />
+          <circle cx="100" cy="60" r="7" />
+        </g>
+      </svg>
+    </div>
+
+    <nav>
+      <div class="logo">MyPortfolio.</div>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#profile">Profile</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#talents">Talents</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <section id="home">
+      <div class="container hero">
+        <div class="hero-text">
+          <div class="small-title">WELCOME TO MY PORTFOLIO</div>
+          <h1>Hi, I'm <span>Maulida Nabila Putri</span></h1>
+          <p>A student who loves learning new things, exploring creativity, and developing skills in technology and design. Welcome to my little space!</p>
+          <a href="#profile" class="btn">Explore My Profile</a>
+        </div>
+
+        <div class="hero-image photo-interactive" id="heroPhoto">
+          <img src="nata2.jpeg" alt="Foto Profil" />
+        </div>
+      </div>
+    </section>
+
+    <section id="profile">
+      <div class="container">
+        <h2 class="section-title">About <span>Me</span></h2>
+
+        <div class="profile-wrapper">
+          <div class="profile-card" id="profileCard">
+            <div class="profile-photo">
+              <img src="nata.jpeg" alt="Foto Maulida" />
+            </div>
+
+            <div class="profile-info">
+              <h3>Maulida Nabila Putri</h3>
+              <p>Hai! Aku Maulida Nabila Putri, seorang siswi yang sedang belajar dan mengembangkan kemampuan di bidang teknologi, desain, dan kreativitas.</p>
+              <p><strong>School:</strong> SMKN 5 Malang</p>
+              <p><strong>Class:</strong> XI RPL</p>
+              <p><strong>Major:</strong> Rekayasa Perangkat Lunak</p>
+              <p><strong>Interest:</strong> Design, Coding, Dance & Editing</p>
+              <span class="profile-tag">Creative Learner</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="container">
+        <h2 class="section-title">My <span>Projects</span></h2>
+
+        <div class="card-grid">
+          <div class="item-card" onclick="bukaModal('dance', this)">
+            <img src="cf dance.jpeg" alt="Dance Competition" />
+            <h3>Dance Competition</h3>
+            <p>Pengalaman mengikuti kompetisi dance.</p>
+            <span class="card-label">Experience</span>
+          </div>
+
+          <div class="item-card" onclick="bukaModal('toeic', this)">
+            <img src="toeic.jpeg" alt="TOEIC Certificate" />
+            <h3>TOEIC Certificate</h3>
+            <p>Sertifikat sebagai bagian dari pengalaman belajar.</p>
+            <span class="card-label">Certificate</span>
+          </div>
+
+          <div class="item-card" onclick="bukaModal('figma', this)">
+            <img src="figma.png" alt="UI UX Design" />
+            <h3>UI/UX Design</h3>
+            <p>Eksplorasi desain tampilan menggunakan Figma.</p>
+            <span class="card-label">Design</span>
+          </div>
+
+          <div class="item-card" onclick="bukaModal('workshop', this)">
+            <img src="work shop.jpeg" alt="Node JS and Prisma Workshop" />
+            <h3>Node JS & Prisma Workshop</h3>
+            <p>Belajar teknologi pengembangan aplikasi.</p>
+            <span class="card-label">Workshop</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="talents">
+      <div class="container">
+        <h2 class="section-title">My <span>Talents</span></h2>
+
+        <div class="card-grid">
+          <div class="item-card talent-card" onclick="bukaModal('basket', this)">
+            <img src="basket.jpeg" alt="Basketball" />
+            <h3>Basketball</h3>
+            <p>Belajar kerja sama tim, fokus, dan sportivitas melalui olahraga basket.</p>
+            <span class="card-label">Sport</span>
+          </div>
+
+          <div class="item-card talent-card" onclick="bukaModal('danceTalent', this)">
+            <img src="dance.jpeg" alt="Dance" />
+            <h3>Dance</h3>
+            <p>Menyalurkan kreativitas dan ekspresi melalui gerakan tari.</p>
+            <span class="card-label">Dance</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="container">
+        <h2 class="section-title">Contact <span>Me</span></h2>
+
+        <div class="contact-box">
+          <p>Have something to say or want to connect? Feel free to send me a message!</p>
+
+          <form id="whatsappForm">
+            <input type="text" id="nama" placeholder="Your name" required />
+            <input type="email" id="gmail" placeholder="Your Gmail" required />
+            <textarea id="pesan" placeholder="Write your message..." required></textarea>
+            <button type="submit">Send Message via WhatsApp</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <footer>© 2026 Maulida Nabila Putri. Made with creativity.</footer>
+
+    <div class="modal" id="detailModal" aria-hidden="true">
+      <div class="modal-content">
+        <button class="close-modal" onclick="tutupModal()" aria-label="Tutup">&times;</button>
+        <h3 id="judulModal"></h3>
+        <p id="isiModal"></p>
+      </div>
+    </div>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>
